@@ -29,7 +29,6 @@
 ```rust
 struct LukaGray {
     name:      &'static str,
-    alias:     &'static str,
     location:  &'static str,
     motto:     &'static str,
     focus:     [&'static str; 4],
@@ -38,8 +37,7 @@ struct LukaGray {
 impl LukaGray {
     fn init() -> Self {
         LukaGray {
-            name:     "Soumo Mukherjee",
-            alias:    "Luka Gray",
+            name:     "Luka Gray",
             location: "India 🇮🇳",
             motto:    "The mask stays on.",
             focus:    [
