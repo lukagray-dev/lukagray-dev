@@ -8,11 +8,11 @@
 <div align="center">
 
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,50:1a0a2e,100:0d0d0d&height=280&section=header&text=Luka%20Gray&fontSize=72&fontColor=c9b8ff&fontAlignY=40&desc=The%20mask%20stays%20on.&descSize=22&descAlignY=62&descColor=7c5cbf&animation=fadeIn&stroke=5c3d99&strokeWidth=2" alt="Luka Gray — The mask stays on." />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,50:1a0a2e,100:0d0d0d&height=280&section=header&text=Luka%20Gray&fontSize=72&fontColor=ffffff&fontAlignY=40&desc=The%20mask%20stays%20on.&descSize=22&descAlignY=62&descColor=ffffff&animation=fadeIn&stroke=5c3d99&strokeWidth=2" alt="Luka Gray — The mask stays on." />
 
 <!-- TYPING SVG -->
 <a href="https://github.com/lukagray-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=9B72FF&center=true&vCenter=true&multiline=false&width=600&lines=Building+desktop+AI+agents+in+Rust+%F0%9F%A6%80;Native+Android+apps+with+Kotlin+%F0%9F%93%B1;Minimalist+tools+%E2%80%94+maximum+impact+%E2%9A%A1;Open+source+%7C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&multiline=false&width=600&lines=Building+desktop+AI+agents+in+Rust+%F0%9F%A6%80;Native+Android+apps+with+Kotlin+%F0%9F%93%B1;Minimalist+tools+%E2%80%94+maximum+impact+%E2%9A%A1;Open+source+%7C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,21 +23,6 @@
 <img src="https://img.shields.io/github/followers/lukagray-dev?style=for-the-badge&color=7c3aed&labelColor=1a0a2e&label=FOLLOWERS" alt="Followers" />
 
 </div>
-
----
-
-<!-- SNAKE ANIMATION — auto-generated daily by GitHub Actions -->
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lukagray-dev/lukagray-dev/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lukagray-dev/lukagray-dev/output/github-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/lukagray-dev/lukagray-dev/output/github-snake-dark.svg" />
-</picture>
-
-</div>
-
----
 
 ## `> whoami`
 
@@ -58,7 +43,7 @@ impl LukaGray {
             location: "India 🇮🇳",
             motto:    "The mask stays on.",
             focus:    [
-                "Desktop AI agents (Rust + Slint UI)",
+                "Desktop AI agents (Rust + Tauri)",
                 "Native Android development (Kotlin)",
                 "Systems programming & performance",
                 "Minimalist, purposeful software",
@@ -68,8 +53,6 @@ impl LukaGray {
 }
 ```
 
----
-
 ## `> ls projects/`
 
 <div align="center">
@@ -78,9 +61,10 @@ impl LukaGray {
 <td width="50%" valign="top">
 
 ### 🦀 [Operon](https://github.com/lukagray-dev/Operon)
-> Desktop-first personal AI agent platform for non-technical users.
-> Built entirely in **Rust** with a native **Slint UI** — no WebView, no Electron.
-> Combines a Rust runtime with a multi-agent architecture.
+
+<!-- about:Operon -->
+> Free Perplexity + Claude Code harness built solo. Local-first AI web research, autonomous desktop/VS Code agent, mobile remote cockpit & Chrome co-pilot in Rust + WebRTC.
+<!-- /about -->
 
 ![Language](https://img.shields.io/github/languages/top/lukagray-dev/Operon?style=flat-square&color=7c3aed&labelColor=1a0a2e)
 ![Stars](https://img.shields.io/github/stars/lukagray-dev/Operon?style=flat-square&color=7c3aed&labelColor=1a0a2e)
@@ -90,8 +74,10 @@ impl LukaGray {
 <td width="50%" valign="top">
 
 ### 🛡️ [Nexus](https://github.com/lukagray-dev/Nexus)
-> Advanced parental control system with spyware-level monitoring capabilities.
-> Built natively in **Kotlin** — no compromises on performance.
+
+<!-- about:Nexus -->
+> Free Android spyware & advanced parental control software featuring real-time GPS tracking, screen monitoring. Access to remote camera, mic, SMS, calls, and more. Powered by WebRTC.
+<!-- /about -->
 
 ![Language](https://img.shields.io/github/languages/top/lukagray-dev/Nexus?style=flat-square&color=7c3aed&labelColor=1a0a2e)
 ![Stars](https://img.shields.io/github/stars/lukagray-dev/Nexus?style=flat-square&color=7c3aed&labelColor=1a0a2e)
@@ -99,49 +85,25 @@ impl LukaGray {
 
 </td>
 </tr>
+</table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
 ### 🎵 [Lunify](https://github.com/lukagray-dev/Lunify)
-> All-in-one local media player & downloader for **Android**.
-> Offline audio/video playback, media extraction via yt-dlp, live preview streaming, and synced playback via WebRTC/WiFi Direct.
+
+<!-- about:Lunify -->
+> An ad-free YouTube Music client and offline audio player for Android with Duo synchronized playback.
+<!-- /about -->
 
 ![Language](https://img.shields.io/github/languages/top/lukagray-dev/Lunify?style=flat-square&color=7c3aed&labelColor=1a0a2e)
 ![Stars](https://img.shields.io/github/stars/lukagray-dev/Lunify?style=flat-square&color=7c3aed&labelColor=1a0a2e)
 ![Last Commit](https://img.shields.io/github/last-commit/lukagray-dev/Lunify?style=flat-square&color=5c3d99&labelColor=1a0a2e)
 
 </td>
-<td width="50%" valign="top">
-
-### ✍️ [Oryn](https://github.com/lukagray-dev/Oryn)
-> Minimalist markdown editor — write markdown without knowing markdown syntax.
-> **Fast & Native**, built in **Rust**.
-
-![Language](https://img.shields.io/github/languages/top/lukagray-dev/Oryn?style=flat-square&color=7c3aed&labelColor=1a0a2e)
-![Stars](https://img.shields.io/github/stars/lukagray-dev/Oryn?style=flat-square&color=7c3aed&labelColor=1a0a2e)
-![Last Commit](https://img.shields.io/github/last-commit/lukagray-dev/Oryn?style=flat-square&color=5c3d99&labelColor=1a0a2e)
-
-</td>
 </tr>
 </table>
 </div>
-
----
-
-## `> cat tech_stack.toml`
-
-<div align="center">
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
 
 ## `> github --stats`
 
@@ -161,11 +123,9 @@ impl LukaGray {
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=lukagray-dev&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C)](https://github.com/ryo-ma/github-profile-trophy)
+<a href="https://github.com/ryo-ma/github-profile-trophy"><img alt="GitHub trophies" src="https://github-profile-trophy.screw-hand.vercel.app/?username=lukagray-dev&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=-1&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" /></a>
 
 </div>
-
----
 
 ## `> curl contact.json`
 
@@ -179,12 +139,19 @@ impl LukaGray {
 
 </div>
 
----
+<!-- SNAKE ANIMATION — auto-generated daily by GitHub Actions -->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lukagray-dev/lukagray-dev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lukagray-dev/lukagray-dev/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/lukagray-dev/lukagray-dev/output/github-snake-dark.svg" />
+</picture>
+
+</div>
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a2e,100:0d0d0d&height=100&section=footer&text=&fontSize=0" alt="footer" />
-
-*"The mask stays on."* &nbsp;·&nbsp; **Luka Gray** &nbsp;·&nbsp; `he/him`
 
 </div>

@@ -1,0 +1,49 @@
+name: Sync project descriptions
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [README.md, .github/workflows/descriptions.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public repository descriptions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          import subprocess
+          from pathlib import Path
+
+          path = Path("README.md")
+          content = path.read_text()
+          for repo in re.findall(r"<!-- about:([\w.-]+) -->", content):
+              data = subprocess.check_output(["gh", "api", f"repos/lukagray-dev/{repo}"])
+              description = json.loads(data)["description"] or ""
+              quote = "> " + " ".join(description.split()) if description else ""
+              start = f"<!-- about:{repo} -->"
+              end = "<!-- /about -->"
+              before, rest = content.split(start, 1)
+              _, after = rest.split(end, 1)
+              content = f"{before}{start}\n{quote}\n{end}{after}"
+          path.write_text(content)
+          PY
+      - name: Commit changed descriptions
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Sync project descriptions"
+          git push
